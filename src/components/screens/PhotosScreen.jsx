@@ -27,9 +27,6 @@ export default function PhotosScreen({ onNext }) {
     "/images/12.jpeg",
     "/images/13.jpeg",
     "/images/14.jpeg",
-    "/images/15.jpeg",
-    "/images/16.jpeg",
-    "/images/17.jpeg",
   ]
 
   return (
@@ -41,7 +38,7 @@ export default function PhotosScreen({ onNext }) {
           transition={{ duration: 0.8 }}
           className="text-3xl md:text-5xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-pink-400 via-fuchsia-400 to-purple-400 drop-shadow"
         >
-          17 sweet captures on your 17th birthday
+          some sweet captures on your birthday😁🤭
         </motion.h2>
         <p className="text-sm text-rose-100/90 mt-1">(Swipe the cards)</p>
       </div>

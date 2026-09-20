@@ -73,7 +73,7 @@ export default function BalloonScreen({ onNext }) {
           className="mt-10"
         >
           <h3 className="text-3xl font-bold text-pink-400 drop-shadow-lg">
-            Happy Birthday priyanshi 🎉
+            Happy Birthday choti height ki badi bhena 🎉
           </h3>
 
           <button

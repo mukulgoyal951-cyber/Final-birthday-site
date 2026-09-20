@@ -7,19 +7,23 @@ import GradientButton from "../GradientButton"
 import { ArrowRight } from "lucide-react"
 
 const fullMessage = `
-Happy Birthday, Priyanshi! 🎉
+Happy Birthday, bhenaaaaaa! 🎉
 
 Wishing you a very happy birthday and a year filled with happiness,
 good health, and success.
 
-As you’ve stepped into 12th, new opportunities, learning experiences,
-and exciting possibilities await you.
+badi behena…
+23 ki ho gayi ho, par height dekh ke
+abhi bhi doubt hota hai. 😭😂
 
-Boards bhi hai iss saal ☠️
-but aaj ke din full maje karo 😄
+jokes apart! achhe se kaam karo and ek din best makeup artist bano khub kamao and fir merko protine gift krna 😁😄
 
 May this year help you grow with confidence,
 clarity, and positivity in everything you do.
+
+Aur haan, age badh rahi hai
+par tension lene ki zarurat nahi…
+height toh waise bhi nahi badhni. 😁😂
 
 Warm wishes for a wonderful birthday
 and a bright future ahead 💖
@@ -113,7 +117,7 @@ export default function MessageScreen({ onNext }) {
               transition={{ duration: 1, delay: 0.5 }}
               className="mt-4 text-lg md:text-2xl text-white/80"
             >
-              Priyanshi 🎉
+              makeup artist 💅🎀
             </motion.p>
           </motion.div>
         )}

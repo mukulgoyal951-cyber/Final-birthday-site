@@ -9,16 +9,16 @@ const rewards = [
   {
     image: "/PNG/Dji.png",
     title: "🧠 Memory Master Unlocked",
-    subtitle: "🎮 Level 16 Cleared",
+    subtitle: "🎮 Level 23 Cleared",
   },
   {
     image: "/PNG/Klu.png",
     title: "some refreshment 🥤",
-    subtitle: "one more can added for your gun🔫",
+    subtitle: "ek thick coffee andar baki ki line aap compelete kro",
   },
   {
     image: "/PNG/Reward3.png",
-    title: "️ complementary dosa with drink✨",
+    title: "️ complementary momos with coffee✨",
     subtitle: "Enjoy your meal 😋",
   },
 ];
@@ -326,6 +326,7 @@ useEffect(() => {
                   <p>
                     Keep smiling, keep shining and
                     keep being amazing.
+                    and ese hi mera ashirwad aapke sath hai ✋
                   </p>
 
                   <br />

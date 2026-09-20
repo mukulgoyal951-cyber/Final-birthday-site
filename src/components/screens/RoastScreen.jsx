@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "framer-motion"
 /* =======================
    CONSTANTS
 ======================= */
-const TARGET = ["H","B","D","P","R","I","N","C","Y"]
+const TARGET = ["H","B","D","A","N","N","U"]
 
 /* =======================
    HELPERS
